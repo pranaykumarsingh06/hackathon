@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voyage - Personalized Travel Planning</title>
+    <meta
+      name="description"
+      content="Voyage is a personalized travel planning dashboard for discovering destinations, building itineraries, managing budgets, packing, and sharing trips."
+    />
+    <script>
+      tailwind = {
+        config: {
+          theme: {
+            extend: {
+              colors: {
+                voyage: {
+                  ink: "#081a3a",
+                  teal: "#008aa6",
+                  cyan: "#11b5c8",
+                  mist: "#eaf8fa",
+                  line: "#dce7ef",
+                },
+              },
+              boxShadow: {
+                soft: "0 20px 60px rgba(8, 26, 58, 0.08)",
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="/static/css/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="loading-screen">
+        <div class="brand-lockup">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span>Voyage</span>
+        </div>
+        <p>Preparing your next adventure...</p>
+      </div>
+    </div>
+    <script src="/static/js/app.js" defer></script>
+  </body>
+</html>
